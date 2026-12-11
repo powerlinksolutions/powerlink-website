@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>POWER LINK | Electrical & CCTV Solutions</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#071426;color:#fff;line-height:1.6}
+header{background:#0b1e38;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+.logo{font-size:23px;font-weight:bold;color:#ff9800}
+.logo span{color:white}
+nav a{color:white;text-decoration:none;margin:0 10px;font-size:14px}
+button{cursor:pointer;border:0;border-radius:6px;padding:10px 15px;font-weight:bold}
+.hero{padding:90px 7%;text-align:center;background:linear-gradient(120deg,#071426,#123d67)}
+.hero h1{font-size:clamp(32px,6vw,55px);line-height:1.2}
+.hero h1 span{color:#ff9800}
+.hero p{margin:22px auto;max-width:650px;color:#d4deeb;font-size:17px}
+.btn{display:inline-block;background:#ff9800;color:#071426;padding:13px 23px;border-radius:6px;text-decoration:none;font-weight:bold;margin:8px}
+.btn2{border:1px solid #ff9800;color:white;padding:12px 22px;border-radius:6px;text-decoration:none;display:inline-block;margin:8px}
+section{padding:65px 7%}
+.title{text-align:center;margin-bottom:35px}
+.title h2{font-size:32px;color:#ff9800}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#102642;padding:28px;border-radius:12px;border:1px solid #203d5e}
+.card h3{color:#ff9800;margin:12px 0}
+.icon{font-size:40px}
+.card p{color:#cbd5e1}
+.about{background:#102642}
+.contact{text-align:center}
+input,textarea,select{width:100%;padding:14px;margin:9px 0;border-radius:6px;border:1px solid #456078;background:#102642;color:white;font-size:16px}
+form{max-width:550px;margin:auto}
+form button{background:#ff9800;width:100%;padding:15px;font-size:16px}
+footer{background:#030b16;text-align:center;padding:28px;color:#aebdce}
+footer span{color:#ff9800}
+#lang{background:#ff9800;color:#071426}
+@media(max-width:650px){
+header{flex-wrap:wrap;gap:12px}
+nav{width:100%;display:flex;flex-wrap:wrap;gap:12px}
+nav a{margin:0}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">POWER<span>LINK</span></div>
+<nav>
+<a href="#home" data-en="Home" data-am="መነሻ">Home</a>
+<a href="#services" data-en="Services" data-am="አገልግሎቶች">Services</a>
+<a href="#about" data-en="About" data-am="ስለ እኛ">About</a>
+<a href="#contact" data-en="Contact" data-am="ያግኙን">Contact</a>
+<button id="lang" onclick="toggleLang()">አማ</button>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<h1>POWERING YOUR FUTURE,<br><span>SECURING YOUR WORLD.</span></h1>
+<p data-en="Professional Electrical, CCTV and Solar Installation Solutions. Quality, Safety and Reliability You Can Trust."
+data-am="ሙያዊ የኤሌክትሪክ፣ CCTV እና የሶላር ተከላ አገልግሎቶች። ጥራት፣ ደህንነት እና እምነት የተሞላበት አገልግሎት።">
+Professional Electrical, CCTV and Solar Installation Solutions.
+Quality, Safety and Reliability You Can Trust.
+</p>
+<a href="#contact" class="btn" data-en="Request a Quote" data-am="የዋጋ ጥያቄ ያቅርቡ">Request a Quote</a>
+<a href="https://wa.me/251900999962" class="btn2">WhatsApp</a>
+</div>
+
+<section id="services">
+<div class="title">
+<h2 data-en="Our Services" data-am="አገልግሎቶቻችን">Our Services</h2>
+<p data-en="Professional solutions for your home and business."
+data-am="ለቤትዎ እና ለድርጅትዎ ሙያዊ መፍትሄዎች።">
+Professional solutions for your home and business.
+</p>
+</div>
+
+<div class="cards">
+<div class="card">
+<div class="icon">⚡</div>
+<h3>Electrical Solutions</h3>
+<p data-en="Building electrical installation, wiring, lighting, maintenance and troubleshooting."
+data-am="የህንፃ ኤሌክትሪክ ዝርጋታ፣ የመብራት ተከላ፣ ጥገና እና ችግር መፍታት።">
+Building electrical installation, wiring, lighting and maintenance.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">📹</div>
+<h3>CCTV Solutions</h3>
+<p data-en="IP cameras, Hikvision systems, DVR/NVR installation, configuration and maintenance."
+data-am="IP Camera፣ Hikvision፣ DVR/NVR ተከላ፣ Configuration እና ጥገና።">
+IP cameras, Hikvision systems, DVR/NVR installation and maintenance.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">☀️</div>
+<h3>Solar Solutions</h3>
+<p data-en="Solar power systems, solar lighting and professional installation."
+data-am="የሶላር ኃይል ሲስተም፣ የሶላር መብራት እና ሙያዊ ተከላ።">
+Solar power systems, solar lighting and professional installation.
+</p>
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="title">
+<h2 data-en="About POWER LINK" data-am="ስለ POWER LINK">About POWER LINK</h2>
+</div>
+<p style="text-align:center;max-width:750px;margin:auto"
+data-en="POWER LINK Electrical & CCTV SOLUTIONS provides professional electrical installation, CCTV security systems and solar energy solutions. Our goal is to deliver reliable, safe and quality services."
+data-am="POWER LINK Electrical & CCTV SOLUTIONS የኤሌክትሪክ ተከላ፣ የCCTV ደህንነት ሲስተም እና የሶላር ኃይል መፍትሄዎችን ያቀርባል። ግባችን አስተማማኝ፣ ደህንነቱ የተጠበቀ እና ጥራት ያለው አገልግሎት መስጠት ነው።">
+POWER LINK Electrical & CCTV SOLUTIONS provides professional electrical installation, CCTV security systems and solar energy solutions.
+</p>
+</section>
+
+<section>
+<div class="title">
+<h2 data-en="Service Coverage" data-am="የአገልግሎት አካባቢዎች">Service Coverage</h2>
+</div>
+<div class="cards">
+<div class="card">📍 Hawassa</div>
+<div class="card">📍 Shashemene</div>
+<div class="card">📍 Addis Ababa</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="title">
+<h2 data-en="Contact Us" data-am="ያግኙን">Contact Us</h2>
+<p>Let's discuss your next project.</p>
+</div>
+
+<form onsubmit="sendQuote(event)">
+<input id="name" placeholder="Your Name" required>
+<input id="phone" type="tel" placeholder="Your Phone Number" required>
+<select id="service">
+<option>CCTV Installation</option>
+<option>Electrical Installation</option>
+<option>Solar Installation</option>
+<option>Maintenance</option>
+<option>Other</option>
+</select>
+<textarea id="message" rows="4" placeholder="Describe your project"></textarea>
+<button type="submit">Send Request via WhatsApp</button>
+</form>
+
+<p style="margin-top:25px">
+📞 <a href="tel:0900999962" style="color:#ff9800">0900999962</a><br>
+✉️ Powerlinkd@gmail.com<br>
+📍 Hawassa / Shashemene
+</p>
+</section>
+
+<footer>
+<p>© 2026 <span>POWER LINK</span> Electrical & CCTV SOLUTIONS</p>
+<p>Powering Your Future, Securing Your World.</p>
+</footer>
+
+<script>
+let lang="en";
+
+function toggleLang(){
+lang=lang==="en"?"am":"en";
+document.querySelectorAll("[data-en]").forEach(el=>{
+el.textContent=el.dataset[lang];
+});
+document.getElementById("lang").textContent=lang==="en"?"አማ":"EN";
+document.documentElement.lang=lang;
+}
+
+function sendQuote(e){
+e.preventDefault();
+let name=document.getElementById("name").value;
+let phone=document.getElementById("phone").value;
+let service=document.getElementById("service").value;
+let message=document.getElementById("message").value;
+
+let text="POWER LINK WEBSITE REQUEST%0A"+
+"Name: "+encodeURIComponent(name)+"%0A"+
+"Phone: "+encodeURIComponent(phone)+"%0A"+
+"Service: "+encodeURIComponent(service)+"%0A"+
+"Details: "+encodeURIComponent(message);
+
+window.open("https://wa.me/251900999962?text="+text,"_blank");
+}
+</script>
+
+</body>
+  </html>
